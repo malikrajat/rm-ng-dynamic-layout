@@ -6,7 +6,7 @@ import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
   standalone: true,
   imports: [LayoutComponent, LayoutItemComponent],
   templateUrl: './grid-areas-example.component.html',
-  styleUrls: ['./grid-areas-example.component.css']
+  styleUrls: ['./grid-areas-example.component.css'],
 })
 export class GridAreasExampleComponent {
   config = {
@@ -17,7 +17,7 @@ export class GridAreasExampleComponent {
     `,
     templateColumns: '200px 1fr 250px',
     templateRows: 'auto 1fr auto',
-    gap: '1rem'
+    gap: '1rem',
   };
 
   mobileConfig = {
@@ -30,6 +30,6 @@ export class GridAreasExampleComponent {
     `,
     templateColumns: '1fr',
     templateRows: 'auto auto 1fr auto auto',
-    gap: '0.75rem'
+    gap: '0.75rem',
   };
 }

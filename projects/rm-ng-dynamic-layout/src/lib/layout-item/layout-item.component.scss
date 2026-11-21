@@ -1,0 +1,112 @@
+// Layout Item Component Styles
+.rm-layout-item {
+  // Base grid item properties
+  grid-column: var(--rm-layout-item-col-span, auto);
+  grid-row: var(--rm-layout-item-row-span, auto);
+  grid-column-start: var(--rm-layout-item-col-start, auto);
+  grid-column-end: var(--rm-layout-item-col-end, auto);
+  grid-row-start: var(--rm-layout-item-row-start, auto);
+  grid-row-end: var(--rm-layout-item-row-end, auto);
+  grid-area: var(--rm-layout-item-area, auto);
+  order: var(--rm-layout-item-order, 0);
+  justify-self: var(--rm-layout-item-justify-self, auto);
+  align-self: var(--rm-layout-item-align-self, auto);
+  
+  // Styling extensibility CSS variables
+  padding: var(--rm-layout-item-padding, 0);
+  margin: var(--rm-layout-item-margin, 0);
+  background: var(--rm-layout-item-background, transparent);
+  border: var(--rm-layout-item-border, none);
+  border-radius: var(--rm-layout-item-border-radius, 0);
+  box-shadow: var(--rm-layout-item-box-shadow, none);
+  min-height: var(--rm-layout-item-min-height, auto);
+  max-height: var(--rm-layout-item-max-height, none);
+  min-width: var(--rm-layout-item-min-width, auto);
+  max-width: var(--rm-layout-item-max-width, none);
+  overflow: var(--rm-layout-item-overflow, visible);
+  opacity: var(--rm-layout-item-opacity, 1);
+  transform: var(--rm-layout-item-transform, none);
+  transition: var(--rm-layout-item-transition, none);
+}
+
+// Base column spans
+.rm-item-span-1 { --rm-layout-item-col-span: span 1; }
+.rm-item-span-2 { --rm-layout-item-col-span: span 2; }
+.rm-item-span-3 { --rm-layout-item-col-span: span 3; }
+.rm-item-span-4 { --rm-layout-item-col-span: span 4; }
+.rm-item-span-5 { --rm-layout-item-col-span: span 5; }
+.rm-item-span-6 { --rm-layout-item-col-span: span 6; }
+.rm-item-span-full { --rm-layout-item-col-span: 1 / -1; }
+
+// Base order classes
+.rm-item-order-1 { --rm-layout-item-order: 1; }
+.rm-item-order-2 { --rm-layout-item-order: 2; }
+.rm-item-order-3 { --rm-layout-item-order: 3; }
+.rm-item-order-4 { --rm-layout-item-order: 4; }
+.rm-item-order-5 { --rm-layout-item-order: 5; }
+.rm-item-order-first { --rm-layout-item-order: -1; }
+.rm-item-order-last { --rm-layout-item-order: 999; }
+
+// Medium screens (≥768px)
+@media (min-width: 768px) {
+  .rm-item-md-span-1 { --rm-layout-item-col-span: span 1; }
+  .rm-item-md-span-2 { --rm-layout-item-col-span: span 2; }
+  .rm-item-md-span-3 { --rm-layout-item-col-span: span 3; }
+  .rm-item-md-span-4 { --rm-layout-item-col-span: span 4; }
+  .rm-item-md-span-5 { --rm-layout-item-col-span: span 5; }
+  .rm-item-md-span-6 { --rm-layout-item-col-span: span 6; }
+  .rm-item-md-span-full { --rm-layout-item-col-span: 1 / -1; }
+  
+  .rm-item-md-order-1 { --rm-layout-item-order: 1; }
+  .rm-item-md-order-2 { --rm-layout-item-order: 2; }
+  .rm-item-md-order-3 { --rm-layout-item-order: 3; }
+  .rm-item-md-order-4 { --rm-layout-item-order: 4; }
+  .rm-item-md-order-5 { --rm-layout-item-order: 5; }
+  .rm-item-md-order-first { --rm-layout-item-order: -1; }
+  .rm-item-md-order-last { --rm-layout-item-order: 999; }
+}
+
+// Large screens (≥992px)
+@media (min-width: 992px) {
+  .rm-item-lg-span-1 { --rm-layout-item-col-span: span 1; }
+  .rm-item-lg-span-2 { --rm-layout-item-col-span: span 2; }
+  .rm-item-lg-span-3 { --rm-layout-item-col-span: span 3; }
+  .rm-item-lg-span-4 { --rm-layout-item-col-span: span 4; }
+  .rm-item-lg-span-5 { --rm-layout-item-col-span: span 5; }
+  .rm-item-lg-span-6 { --rm-layout-item-col-span: span 6; }
+  .rm-item-lg-span-full { --rm-layout-item-col-span: 1 / -1; }
+  
+  .rm-item-lg-order-1 { --rm-layout-item-order: 1; }
+  .rm-item-lg-order-2 { --rm-layout-item-order: 2; }
+  .rm-item-lg-order-3 { --rm-layout-item-order: 3; }
+  .rm-item-lg-order-4 { --rm-layout-item-order: 4; }
+  .rm-item-lg-order-5 { --rm-layout-item-order: 5; }
+  .rm-item-lg-order-first { --rm-layout-item-order: -1; }
+  .rm-item-lg-order-last { --rm-layout-item-order: 999; }
+}
+
+// Utility classes for common item behaviors
+.rm-layout-item--fill {
+  width: 100%;
+  height: 100%;
+}
+
+.rm-layout-item--center {
+  justify-self: center;
+  align-self: center;
+}
+
+.rm-layout-item--stretch {
+  justify-self: stretch;
+  align-self: stretch;
+}
+
+.rm-layout-item--start {
+  justify-self: start;
+  align-self: start;
+}
+
+.rm-layout-item--end {
+  justify-self: end;
+  align-self: end;
+}

@@ -1,0 +1,182 @@
+name: CI
+
+# ===========================================================================
+# TRIGGERS - the `main` branch and tags created from `main` only.
+#
+#   push to `main`      -> CI runs.
+#   push of a `v*` tag  -> CI runs, but the guard job refuses to continue
+#                          unless that tag points at a commit contained in
+#                          `main`. A tag made from a feature branch is rejected.
+#   manual dispatch     -> allowed only when started on `main`.
+#
+# No feature branch can start this workflow, and no job runs until the guard
+# job has approved the run.
+#
+# Want a different branch, PR checks or another tag pattern?
+# GITHUB_ACTIONS_GUIDE.md in the repository root lists every line to change.
+# ===========================================================================
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+# Only keep the newest run for a given ref to save CI minutes.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  # Angular + Vitest builds need a little more headroom than the default heap.
+  NODE_OPTIONS: --max-old-space-size=4096
+  CI: true
+
+# This workflow is a pure quality gate: it never uploads artifacts and never
+# publishes anything. Build output stays inside the runner and is discarded.
+jobs:
+  # ---------------------------------------------------------------------------
+  # 0. Guard: the single place that decides whether a run is allowed.
+  #    Every other job needs this job, so a rejected run stops after one minute
+  #    and nothing else is executed.
+  # ---------------------------------------------------------------------------
+  guard:
+    name: "Verify trigger (main, or a tag on main)"
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository (full history)
+        uses: actions/checkout@v4
+        with:
+          # Full history is required to prove a tag is contained in `main`.
+          fetch-depth: 0
+
+      - name: Verify this run is allowed
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REF: ${{ github.ref }}
+          REF_NAME: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+
+          # 1) The `main` branch: pushes and manual runs started on main.
+          if [ "$REF" = "refs/heads/main" ]; then
+            echo "Allowed: '$REF_NAME' via $EVENT_NAME ($SHA)."
+            exit 0
+          fi
+
+          # 2) Tags: allowed only when they point at a commit that is on main.
+          if [[ "$REF" == refs/tags/* ]]; then
+            git fetch --no-tags origin main
+            if git merge-base --is-ancestor "$SHA" FETCH_HEAD; then
+              echo "Allowed: tag '$REF_NAME' points at a commit contained in main."
+              exit 0
+            fi
+            echo "::error::Tag '$REF_NAME' ($SHA) is not on main. This workflow only runs for tags created from the main branch."
+            exit 1
+          fi
+
+          # 3) Everything else - feature branches, other refs - is refused.
+          echo "::error::Ref '$REF' is not allowed. This workflow only runs for the 'main' branch or for tags created from main. See GITHUB_ACTIONS_GUIDE.md to change this."
+          exit 1
+
+  # ---------------------------------------------------------------------------
+  # 1. Code quality: Biome formatting, linting and import organisation.
+  # ---------------------------------------------------------------------------
+  quality:
+    name: "Lint and format (Biome)"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: [guard]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check formatting
+        run: npm run format:check
+
+      - name: Lint sources
+        run: npm run lint
+
+      - name: Run full Biome check
+        run: npm run ci
+
+  # ---------------------------------------------------------------------------
+  # 2. Tests: unit tests with enforced coverage thresholds across Node LTS lines.
+  # ---------------------------------------------------------------------------
+  test:
+    name: Unit tests (Node ${{ matrix.node-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    needs: [guard]
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: [20.x, 22.x, 24.x]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build library
+        run: npm run build
+
+      - name: Run library unit tests with coverage
+        run: npm run test:coverage
+
+      - name: Run demo app unit tests
+        run: npm run test:app
+
+  # ---------------------------------------------------------------------------
+  # 3. Build: production library package plus the demo application.
+  # ---------------------------------------------------------------------------
+  build:
+    name: "Build library and demo app"
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    needs: [quality, test]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build library
+        run: npm run build
+
+      - name: Verify the publishable npm package
+        run: npm pack --dry-run ./dist/rm-ng-dynamic-layout
+
+      - name: Build demo application
+        run: npm run build:app

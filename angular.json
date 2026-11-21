@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "pnpm"
+    "packageManager": "npm",
+    "analytics": false
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -27,7 +28,21 @@
         "test": {
           "builder": "@angular/build:unit-test",
           "options": {
-            "tsConfig": "projects/rm-ng-dynamic-layout/tsconfig.spec.json"
+            "tsConfig": "projects/rm-ng-dynamic-layout/tsconfig.spec.json",
+            "runner": "vitest",
+            "coverage": true,
+            "coverageExclude": [
+              "projects/rm-ng-dynamic-layout/src/**/*.spec.ts",
+              "projects/rm-ng-dynamic-layout/src/**/*.d.ts"
+            ],
+            "coverageReporters": ["text", "text-summary", "html", "lcov", "json-summary"],
+            "coverageThresholds": {
+              "perFile": true,
+              "statements": 90,
+              "branches": 90,
+              "functions": 90,
+              "lines": 90
+            }
           }
         }
       }
@@ -50,9 +65,7 @@
                 "input": "projects/rm-ng-dynamic-layout-main/public"
               }
             ],
-            "styles": [
-              "projects/rm-ng-dynamic-layout-main/src/styles.css"
-            ]
+            "styles": ["projects/rm-ng-dynamic-layout-main/src/styles.css"]
           },
           "configurations": {
             "production": {

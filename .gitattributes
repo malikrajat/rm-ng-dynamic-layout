@@ -1,0 +1,16 @@
+# Normalise every text file to LF in the repository and in working trees so
+# Biome formatting is identical on Windows, macOS and Linux.
+* text=auto eol=lf
+
+# Binary assets must never be line-ending converted.
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+
+# Lock files are generated: keep them out of diffs and language statistics.
+package-lock.json -diff linguist-generated

@@ -5,6 +5,43 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- **Biome tooling** - `biome.json` replaces Prettier as the single formatter, linter and import
+  organiser. New scripts: `lint`, `lint:fix`, `format`, `format:check`, `check`, `check:fix`, `ci`.
+- **Unit test suite** - 71 Vitest specs covering `LayoutComponent`, `LayoutItemComponent`,
+  `RmNgDynamicLayoutModule` and the public API, gated at 90% statements/branches/functions/lines
+  per file.
+- **Continuous integration** - `.github/workflows/ci.yml` runs Biome checks, the unit tests with
+  coverage on Node 20/22/24 and both production builds. It is a pass/fail quality gate only — it
+  uploads no artifacts and publishes nothing.
+- **CI trigger restriction** - the workflow only starts for the `main` branch, for tags whose commit
+  is contained in `main`, and for manual runs started on `main`. A dedicated `guard` job validates
+  the ref, and every other job depends on it. `GITHUB_ACTIONS_GUIDE.md` documents how to extend this
+  to other branches.
+
+### Fixed
+
+- **CSS custom properties were never applied.** `Renderer2.setStyle`/`removeStyle` were called
+  without `RendererStyleFlags2.DashCase`, so Angular assigned `style['--rm-layout-…']` instead of
+  calling `CSSStyleDeclaration.setProperty`. Every `config`, `responsive`, `columns`, `rows` and
+  `gap` value was silently ignored.
+- **Hyphenated grid styles were never applied.** The same missing flag affected `grid-column`,
+  `grid-row`, `grid-area`, `justify-self` and `align-self` on `rm-layout-item`.
+- **`cssClass` rejected multiple classes.** Passing a whitespace separated class list (as shown
+  throughout the docs) threw `InvalidCharacterError`; each class is now applied individually.
+- **Type declarations were missing from the published package.** The `files` allowlist referenced
+  non-existent `bundles/`, `esm2022/` and root `*.d.ts` entries, excluding `types/` from the
+  tarball.
+
+### Changed
+
+- Workspace scripts now target explicit projects (`build`, `build:app`, `test`, `test:app`,
+  `test:coverage`, `test:watch`, `verify`).
+- All repository files are normalised to LF line endings via `.gitattributes`.
+
 ## [1.0.0] - 2026-01-01
 
 ### Added

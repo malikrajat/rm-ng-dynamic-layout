@@ -45,18 +45,61 @@ For feature requests:
 git clone https://github.com/yourusername/rm-ng-dynamic-layout.git
 cd rm-ng-dynamic-layout
 
-# Install dependencies
-npm install
+# Install dependencies (npm 10+)
+npm ci
 
-# Start development server
-ng serve rm-ng-dynamic-layout-main
+# Start the demo development server
+npm start
 
-# Build library
-ng build rm-ng-dynamic-layout
+# Build the library
+npm run build
 
-# Run tests
-ng test rm-ng-dynamic-layout
+# Run the library unit tests (watch mode)
+npm run test:watch
+
+# Run the library unit tests once, with the 90% coverage gate
+npm run test:coverage
+
+# Lint + format check
+npm run check
 ```
+
+#### Code Quality Tooling
+
+This repository uses [Biome](https://biomejs.dev) as the single formatter, linter and import
+organiser — there is no Prettier or ESLint configuration. Biome runs with `lineEnding: "lf"`,
+single quotes, trailing commas and a 100 character print width (see `biome.json`).
+
+| Command | Purpose |
+| --- | --- |
+| `npm run format` | Rewrite files with the Biome formatter |
+| `npm run format:check` | Fail if any file is not formatted |
+| `npm run lint` | Run the Biome linter |
+| `npm run lint:fix` | Apply safe lint fixes |
+| `npm run check` | Format + lint + import organisation |
+| `npm run check:fix` | Same as `check`, but writes the fixes |
+| `npm run ci` | The exact check that GitHub Actions runs |
+| `npm test` | Unit tests with the coverage thresholds enforced |
+| `npm run test:coverage` | Unit tests + HTML/LCOV coverage reports in `coverage/` |
+| `npm run test:app` | Unit tests for the demo application |
+| `npm run verify` | `check` + `build` + `test:coverage` in one go |
+
+Two Biome rules are intentionally disabled for this codebase:
+
+- `style.useImportType` — Angular resolves constructor parameter types such as `ElementRef` and
+  `Renderer2` as DI tokens, so those imports must stay runtime imports (Angular reports `NG2003`
+  for type-only imports).
+- `complexity.useLiteralKeys` — the workspace enables TypeScript's
+  `noPropertyAccessFromIndexSignature`, so index-signature access must use bracket notation.
+
+#### Coverage Requirements
+
+The library enforces **90% minimum coverage** for statements, branches, functions and lines, per
+file (`angular.json` → `rm-ng-dynamic-layout:test`). `npm test` fails when the threshold is not
+met. The current suite sits at ~98%.
+
+Tests are written with [Vitest](https://vitest.dev) through the
+`@angular/build:unit-test` builder and live next to the code they cover (`*.spec.ts`).
 
 #### Pull Request Process
 

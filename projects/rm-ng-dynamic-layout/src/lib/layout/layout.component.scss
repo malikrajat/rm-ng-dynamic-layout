@@ -1,0 +1,129 @@
+// Layout Component Styles
+.rm-layout {
+  display: grid;
+  
+  // CSS Grid properties using CSS custom properties
+  grid-template-columns: var(--rm-layout-template-columns, repeat(var(--rm-layout-columns, 12), 1fr));
+  grid-template-rows: var(--rm-layout-template-rows, repeat(var(--rm-layout-rows, auto), auto));
+  grid-template-areas: var(--rm-layout-template-areas, none);
+  gap: var(--rm-layout-gap, 1rem);
+  column-gap: var(--rm-layout-column-gap, var(--rm-layout-gap, 1rem));
+  row-gap: var(--rm-layout-row-gap, var(--rm-layout-gap, 1rem));
+  grid-auto-columns: var(--rm-layout-auto-columns, auto);
+  grid-auto-rows: var(--rm-layout-auto-rows, auto);
+  grid-auto-flow: var(--rm-layout-auto-flow, row);
+  
+  // Styling extensibility CSS variables
+  padding: var(--rm-layout-padding, 0);
+  margin: var(--rm-layout-margin, 0);
+  background: var(--rm-layout-background, transparent);
+  border: var(--rm-layout-border, none);
+  border-radius: var(--rm-layout-border-radius, 0);
+  box-shadow: var(--rm-layout-box-shadow, none);
+  min-height: var(--rm-layout-min-height, auto);
+  max-height: var(--rm-layout-max-height, none);
+  width: var(--rm-layout-width, auto);
+  max-width: var(--rm-layout-max-width, none);
+  overflow: var(--rm-layout-overflow, visible);
+}
+
+// Base responsive column classes (mobile-first)
+.rm-layout-cols-1 { --rm-layout-columns: 1; }
+.rm-layout-cols-2 { --rm-layout-columns: 2; }
+.rm-layout-cols-3 { --rm-layout-columns: 3; }
+.rm-layout-cols-4 { --rm-layout-columns: 4; }
+.rm-layout-cols-5 { --rm-layout-columns: 5; }
+.rm-layout-cols-6 { --rm-layout-columns: 6; }
+.rm-layout-cols-12 { --rm-layout-columns: 12; }
+
+// Base gap classes
+.rm-layout-gap-xs { --rm-layout-gap: 0.25rem; }
+.rm-layout-gap-sm { --rm-layout-gap: 0.5rem; }
+.rm-layout-gap-md { --rm-layout-gap: 1rem; }
+.rm-layout-gap-lg { --rm-layout-gap: 1.5rem; }
+.rm-layout-gap-xl { --rm-layout-gap: 2rem; }
+
+// Small screens (≥576px)
+@media (min-width: 576px) {
+  .rm-layout-sm-1 { --rm-layout-columns: 1; }
+  .rm-layout-sm-2 { --rm-layout-columns: 2; }
+  .rm-layout-sm-3 { --rm-layout-columns: 3; }
+  .rm-layout-sm-4 { --rm-layout-columns: 4; }
+  .rm-layout-sm-5 { --rm-layout-columns: 5; }
+  .rm-layout-sm-6 { --rm-layout-columns: 6; }
+  .rm-layout-sm-12 { --rm-layout-columns: 12; }
+  
+  .rm-layout-sm-gap-xs { --rm-layout-gap: 0.25rem; }
+  .rm-layout-sm-gap-sm { --rm-layout-gap: 0.5rem; }
+  .rm-layout-sm-gap-md { --rm-layout-gap: 1rem; }
+  .rm-layout-sm-gap-lg { --rm-layout-gap: 1.5rem; }
+  .rm-layout-sm-gap-xl { --rm-layout-gap: 2rem; }
+}
+
+// Medium screens (≥768px)
+@media (min-width: 768px) {
+  .rm-layout-md-1 { --rm-layout-columns: 1; }
+  .rm-layout-md-2 { --rm-layout-columns: 2; }
+  .rm-layout-md-3 { --rm-layout-columns: 3; }
+  .rm-layout-md-4 { --rm-layout-columns: 4; }
+  .rm-layout-md-5 { --rm-layout-columns: 5; }
+  .rm-layout-md-6 { --rm-layout-columns: 6; }
+  .rm-layout-md-12 { --rm-layout-columns: 12; }
+  
+  .rm-layout-md-gap-xs { --rm-layout-gap: 0.25rem; }
+  .rm-layout-md-gap-sm { --rm-layout-gap: 0.5rem; }
+  .rm-layout-md-gap-md { --rm-layout-gap: 1rem; }
+  .rm-layout-md-gap-lg { --rm-layout-gap: 1.5rem; }
+  .rm-layout-md-gap-xl { --rm-layout-gap: 2rem; }
+}
+
+// Large screens (≥992px)
+@media (min-width: 992px) {
+  .rm-layout-lg-1 { --rm-layout-columns: 1; }
+  .rm-layout-lg-2 { --rm-layout-columns: 2; }
+  .rm-layout-lg-3 { --rm-layout-columns: 3; }
+  .rm-layout-lg-4 { --rm-layout-columns: 4; }
+  .rm-layout-lg-5 { --rm-layout-columns: 5; }
+  .rm-layout-lg-6 { --rm-layout-columns: 6; }
+  .rm-layout-lg-12 { --rm-layout-columns: 12; }
+  
+  .rm-layout-lg-gap-xs { --rm-layout-gap: 0.25rem; }
+  .rm-layout-lg-gap-sm { --rm-layout-gap: 0.5rem; }
+  .rm-layout-lg-gap-md { --rm-layout-gap: 1rem; }
+  .rm-layout-lg-gap-lg { --rm-layout-gap: 1.5rem; }
+  .rm-layout-lg-gap-xl { --rm-layout-gap: 2rem; }
+}
+
+// Extra large screens (≥1200px)
+@media (min-width: 1200px) {
+  .rm-layout-xl-1 { --rm-layout-columns: 1; }
+  .rm-layout-xl-2 { --rm-layout-columns: 2; }
+  .rm-layout-xl-3 { --rm-layout-columns: 3; }
+  .rm-layout-xl-4 { --rm-layout-columns: 4; }
+  .rm-layout-xl-5 { --rm-layout-columns: 5; }
+  .rm-layout-xl-6 { --rm-layout-columns: 6; }
+  .rm-layout-xl-12 { --rm-layout-columns: 12; }
+  
+  .rm-layout-xl-gap-xs { --rm-layout-gap: 0.25rem; }
+  .rm-layout-xl-gap-sm { --rm-layout-gap: 0.5rem; }
+  .rm-layout-xl-gap-md { --rm-layout-gap: 1rem; }
+  .rm-layout-xl-gap-lg { --rm-layout-gap: 1.5rem; }
+  .rm-layout-xl-gap-xl { --rm-layout-gap: 2rem; }
+}
+
+// Utility classes for common layouts
+.rm-layout--full-height {
+  min-height: 100vh;
+}
+
+.rm-layout--full-width {
+  width: 100%;
+}
+
+.rm-layout--centered {
+  place-items: center;
+}
+
+.rm-layout--stretch {
+  place-items: stretch;
+}

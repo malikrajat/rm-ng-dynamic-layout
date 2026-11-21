@@ -1,24 +1,25 @@
 {
-  "name": ".",
+  "name": "rm-ng-dynamic-layout-workspace",
   "version": "0.0.0",
+  "description": "Workspace for building, testing and publishing the rm-ng-dynamic-layout Angular library",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build",
-    "watch": "ng build --watch --configuration development",
-    "test": "ng test"
-  },
-  "prettier": {
-    "printWidth": 100,
-    "singleQuote": true,
-    "overrides": [
-      {
-        "files": "*.html",
-        "options": {
-          "parser": "angular"
-        }
-      }
-    ]
+    "build": "ng build rm-ng-dynamic-layout",
+    "build:app": "ng build rm-ng-dynamic-layout-main",
+    "watch": "ng build rm-ng-dynamic-layout --watch --configuration development",
+    "test": "ng test rm-ng-dynamic-layout --watch=false",
+    "test:watch": "ng test rm-ng-dynamic-layout",
+    "test:app": "ng test rm-ng-dynamic-layout-main --watch=false",
+    "test:coverage": "ng test rm-ng-dynamic-layout --watch=false --coverage",
+    "lint": "biome lint .",
+    "lint:fix": "biome lint --write .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "check": "biome check .",
+    "check:fix": "biome check --write .",
+    "ci": "biome ci .",
+    "verify": "npm run check && npm run build && npm run test:coverage"
   },
   "private": true,
   "packageManager": "npm@10.9.2",
@@ -36,6 +37,8 @@
     "@angular/build": "^21.1.0-next.3",
     "@angular/cli": "^21.1.0-next.3",
     "@angular/compiler-cli": "^21.1.0-next.0",
+    "@biomejs/biome": "^2.5.14",
+    "@vitest/coverage-v8": "^4.0.16",
     "jsdom": "^27.1.0",
     "ng-packagr": "^21.1.0-next.0",
     "typescript": "~5.9.2",

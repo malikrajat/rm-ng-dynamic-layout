@@ -1,3 +1,4 @@
+import { NgFor } from '@angular/common';
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
@@ -5,9 +6,9 @@ import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, LayoutComponent, LayoutItemComponent],
+  imports: [NgFor, RouterOutlet, LayoutComponent, LayoutItemComponent],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
   protected readonly title = signal('RM Angular Dynamic Layout');
@@ -31,33 +32,33 @@ export class App {
     {
       icon: '🎯',
       title: 'Content-Agnostic',
-      description: 'Works with any content - no assumptions about charts, cards, or components'
+      description: 'Works with any content - no assumptions about charts, cards, or components',
     },
     {
       icon: '🏗️',
       title: 'CSS Grid Based',
-      description: 'Modern, powerful layout system with zero JavaScript overhead'
+      description: 'Modern, powerful layout system with zero JavaScript overhead',
     },
     {
       icon: '📱',
       title: 'Responsive',
-      description: '90+ utility classes for mobile-first responsive design'
+      description: '90+ utility classes for mobile-first responsive design',
     },
     {
       icon: '🎨',
       title: 'Customizable',
-      description: '35+ CSS variables for complete styling control'
+      description: '35+ CSS variables for complete styling control',
     },
     {
       icon: '🌳',
       title: 'Tree-Shakable',
-      description: 'Optimized for modern bundlers with minimal footprint'
+      description: 'Optimized for modern bundlers with minimal footprint',
     },
     {
       icon: '⚡',
       title: 'Angular 17+',
-      description: 'Standalone components with full TypeScript support'
-    }
+      description: 'Standalone components with full TypeScript support',
+    },
   ];
 
   protected readonly portfolioItems = [
@@ -66,6 +67,6 @@ export class App {
     { title: 'Admin Panel', category: 'Dashboard', color: 'accent' },
     { title: 'Landing Page', category: 'Marketing', color: 'success' },
     { title: 'Card Gallery', category: 'Gallery', color: 'warning' },
-    { title: 'Data Visualization', category: 'Analytics', color: 'info' }
+    { title: 'Data Visualization', category: 'Analytics', color: 'info' },
   ];
 }

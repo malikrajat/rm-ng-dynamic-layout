@@ -6,6 +6,6 @@ import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
   standalone: true,
   imports: [LayoutComponent, LayoutItemComponent],
   templateUrl: './basic-example.component.html',
-  styleUrls: ['./basic-example.component.css']
+  styleUrls: ['./basic-example.component.css'],
 })
 export class BasicExampleComponent {}

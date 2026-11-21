@@ -1,0 +1,19 @@
+.theme-light {
+  --rm-layout-background: #f8fafc;
+  --rm-layout-item-background: #ffffff;
+  --rm-layout-item-border-radius: 8px;
+  color: #0f172a;
+}
+
+.theme-dark {
+  --rm-layout-background: #0b1020;
+  --rm-layout-item-background: #121a2b;
+  --rm-layout-item-border-radius: 8px;
+  color: #e5e7eb;
+}
+
+.tile {
+  border: 1px solid #e5e5e5;
+  padding: 0.75rem;
+  border-radius: 8px;
+}

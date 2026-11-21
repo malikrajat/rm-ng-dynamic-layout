@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">RM Angular Dynamic Layout</title>
+  <desc id="desc">A dashboard built from named CSS Grid areas beside a mobile-first sequence that moves from one column to two columns to four columns.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#111a33"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5470"/>
+      <stop offset="1" stop-color="#dd0031"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151f3d"/>
+      <stop offset="1" stop-color="#0f1730"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22305a"/>
+      <stop offset="1" stop-color="#1a2547"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .title { font: 700 27px/1.2 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f6f8ff; }
+      .subtitle { font: 400 14px/1.5 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9aa8c7; }
+      .eyebrow { font: 700 11px/1 'Segoe UI', Helvetica, Arial, sans-serif; fill: #ffb3c0; letter-spacing: 1.6px; }
+      .cardLabel { font: 600 12px/1 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8ea0c4; letter-spacing: 1.2px; }
+      .area { font: 600 12px/1 'Segoe UI', Helvetica, Arial, sans-serif; fill: #dfe7ff; }
+      .areaMuted { font: 400 10px/1 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8fa1c8; }
+      .code { font: 500 12.5px/1 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; fill: #a8c7ff; }
+      .step { font: 600 11px/1 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9aa8c7; }
+      .bp { font: 700 10px/1 'Cascadia Code', Consolas, monospace; fill: #ff9aac; }
+      .tiny { font: 400 10.5px/1 'Segoe UI', Helvetica, Arial, sans-serif; fill: #7f90b4; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="560" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="560" rx="22" fill="url(#grid)"/>
+
+  <!-- Header -->
+  <rect x="40" y="36" width="170" height="24" rx="12" fill="#dd0031" fill-opacity="0.16" stroke="#dd0031" stroke-opacity="0.55"/>
+  <text x="52" y="52" class="eyebrow">ANGULAR · CSS GRID</text>
+  <text x="40" y="92" class="title">Layout anatomy, without layout JavaScript</text>
+  <text x="40" y="116" class="subtitle">Two standalone components write CSS custom properties. The browser does the rest.</text>
+
+  <!-- Left card: named areas -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="146" width="566" height="372" rx="16" fill="url(#card)" stroke="#2a3a63"/>
+  </g>
+  <text x="64" y="176" class="cardLabel">TEMPLATE AREAS</text>
+  <text x="522" y="176" class="bp">rm-layout</text>
+
+  <!-- browser chrome -->
+  <rect x="64" y="192" width="518" height="300" rx="12" fill="#0a1022" stroke="#243356"/>
+  <circle cx="80" cy="208" r="4" fill="#ff5f57"/>
+  <circle cx="94" cy="208" r="4" fill="#febc2e"/>
+  <circle cx="108" cy="208" r="4" fill="#28c840"/>
+  <rect x="128" y="202" width="160" height="12" rx="6" fill="#1a2748"/>
+
+  <!-- dashboard grid preview -->
+  <g transform="translate(80 228)">
+    <rect x="0" y="0" width="486" height="44" rx="8" fill="#dd0031" fill-opacity="0.16" stroke="#dd0031" stroke-opacity="0.5"/>
+    <text x="14" y="20" class="area">header</text>
+    <text x="14" y="34" class="areaMuted">templateAreas: "header header"</text>
+
+    <rect x="0" y="56" width="118" height="150" rx="8" fill="url(#tile)" stroke="#2e3f6d"/>
+    <text x="14" y="78" class="area">sidebar</text>
+    <rect x="132" y="56" width="354" height="150" rx="8" fill="url(#tile)" stroke="#2e3f6d"/>
+    <text x="146" y="78" class="area">main</text>
+    <rect x="146" y="92" width="160" height="98" rx="7" fill="#2b3b69" stroke="#3a4d80"/>
+    <rect x="318" y="92" width="154" height="98" rx="7" fill="#2b3b69" stroke="#3a4d80"/>
+    <text x="158" y="112" class="areaMuted">nested grid</text>
+    <text x="330" y="112" class="areaMuted">nested grid</text>
+
+    <rect x="0" y="218" width="486" height="52" rx="8" fill="url(#tile)" stroke="#2e3f6d"/>
+    <text x="14" y="240" class="area">footer</text>
+    <text x="14" y="256" class="areaMuted">gap: '1rem' · columns: 12</text>
+  </g>
+
+  <!-- Right card: breakpoints -->
+  <g filter="url(#shadow)">
+    <rect x="630" y="146" width="530" height="372" rx="16" fill="url(#card)" stroke="#2a3a63"/>
+  </g>
+  <text x="654" y="176" class="cardLabel">MOBILE-FIRST UTILITIES</text>
+  <text x="1042" y="176" class="bp">rm-layout-item</text>
+
+  <!-- mobile -->
+  <g transform="translate(662 208)">
+    <rect x="0" y="0" width="96" height="180" rx="10" fill="#0a1022" stroke="#243356"/>
+    <rect x="12" y="14" width="72" height="34" rx="6" fill="#dd0031" fill-opacity="0.2" stroke="#dd0031" stroke-opacity="0.5"/>
+    <rect x="12" y="56" width="72" height="34" rx="6" fill="#2b3b69" stroke="#3a4d80"/>
+    <rect x="12" y="98" width="72" height="34" rx="6" fill="#2b3b69" stroke="#3a4d80"/>
+    <rect x="12" y="140" width="72" height="34" rx="6" fill="#2b3b69" stroke="#3a4d80"/>
+    <text x="48" y="204" text-anchor="middle" class="step">1 column</text>
+    <text x="48" y="221" text-anchor="middle" class="bp">base</text>
+  </g>
+
+  <path d="M774 306h34" stroke="#40558c" stroke-width="2" stroke-linecap="round"/>
+  <path d="M803 300l8 6-8 6" fill="none" stroke="#40558c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- tablet -->
+  <g transform="translate(820 208)">
+    <rect x="0" y="0" width="132" height="180" rx="10" fill="#0a1022" stroke="#243356"/>
+    <rect x="12" y="14" width="50" height="76" rx="6" fill="#dd0031" fill-opacity="0.2" stroke="#dd0031" stroke-opacity="0.5"/>
+    <rect x="70" y="14" width="50" height="76" rx="6" fill="#2b3b69" stroke="#3a4d80"/>
+    <rect x="12" y="98" width="50" height="76" rx="6" fill="#2b3b69" stroke="#3a4d80"/>
+    <rect x="70" y="98" width="50" height="76" rx="6" fill="#2b3b69" stroke="#3a4d80"/>
+    <text x="66" y="204" text-anchor="middle" class="step">2 columns</text>
+    <text x="66" y="221" text-anchor="middle" class="bp">md ≥768px</text>
+  </g>
+
+  <path d="M964 306h32" stroke="#40558c" stroke-width="2" stroke-linecap="round"/>
+  <path d="M991 300l8 6-8 6" fill="none" stroke="#40558c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- desktop -->
+  <g transform="translate(1008 208)">
+    <rect x="0" y="0" width="128" height="180" rx="10" fill="#0a1022" stroke="#243356"/>
+    <rect x="12" y="14" width="104" height="34" rx="6" fill="#dd0031" fill-opacity="0.2" stroke="#dd0031" stroke-opacity="0.5"/>
+    <rect x="12" y="56" width="22" height="118" rx="6" fill="#2b3b69" stroke="#3a4d80"/>
+    <rect x="42" y="56" width="74" height="56" rx="6" fill="#2b3b69" stroke="#3a4d80"/>
+    <rect x="42" y="120" width="74" height="54" rx="6" fill="#2b3b69" stroke="#3a4d80"/>
+    <text x="64" y="204" text-anchor="middle" class="step">4 columns</text>
+    <text x="64" y="221" text-anchor="middle" class="bp">lg ≥992px</text>
+  </g>
+
+  <!-- code strip -->
+  <rect x="654" y="462" width="482" height="36" rx="8" fill="#0a1022" stroke="#243356"/>
+  <text x="670" y="485" class="code">cssClass="rm-layout-cols-1 rm-layout-md-2 rm-layout-lg-4"</text>
+  <text x="654" y="447" class="tiny">The same markup, three viewport widths, zero resize listeners.</text>
+
+  <!-- bottom badges -->
+  <text x="40" y="548" class="tiny">rm-layout · rm-layout-item · 90+ utility classes · 35+ CSS variables · Angular 17+</text>
+  <text x="1160" y="548" text-anchor="end" class="tiny">MIT · production ready</text>
+
+  <!-- accent rail -->
+  <rect x="0" y="0" width="6" height="560" fill="url(#accent)"/>
+</svg>
