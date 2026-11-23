@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
+import { LayoutComponent, LayoutItemComponent } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @Component({
   selector: 'app-responsive-example',

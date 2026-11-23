@@ -1,10 +1,15 @@
-# RM Angular Dynamic Layout
+# @codewithrajat/rm-ng-dynamic-layout
 
-[![npm version](https://badge.fury.io/js/rm-ng-dynamic-layout.svg)](https://badge.fury.io/js/rm-ng-dynamic-layout)
+[![npm version](https://img.shields.io/npm/v/@codewithrajat/rm-ng-dynamic-layout.svg)](https://www.npmjs.com/package/@codewithrajat/rm-ng-dynamic-layout)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Angular](https://img.shields.io/badge/Angular-17%2B-red.svg)](https://angular.io/)
+[![Angular](https://img.shields.io/badge/Angular-22%2B-red.svg)](https://angular.dev/)
+[![Open in StackBlitz](https://img.shields.io/badge/Open_in_StackBlitz-1389FD?logo=stackblitz&logoColor=white)](https://stackblitz.com/edit/stackblitz-starters-2dbzubwa)
 
 A content-agnostic Angular layout library using CSS Grid for flexible, responsive layouts.
+
+## Live Demo
+
+Try the library without setting anything up: **[Open the live StackBlitz demo](https://stackblitz.com/edit/stackblitz-starters-2dbzubwa)**.
 
 ## Why This Library?
 
@@ -13,20 +18,20 @@ A content-agnostic Angular layout library using CSS Grid for flexible, responsiv
 - **📱 Responsive**: 90+ utility classes for mobile-first responsive design
 - **🎨 Fully Customizable**: 35+ CSS variables for complete styling control
 - **🌳 Tree-Shakable**: Optimized for modern bundlers with minimal footprint
-- **⚡ Angular 17+ Ready**: Standalone components with full TypeScript support
+- **⚡ Angular 22+ Ready**: Standalone components with full TypeScript support
 
 ## Quick Start
 
 ### Installation
 
 ```bash
-npm install rm-ng-dynamic-layout
+npm install @codewithrajat/rm-ng-dynamic-layout
 ```
 
 ### Basic Usage
 
 ```typescript
-import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
+import { LayoutComponent, LayoutItemComponent } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @Component({
   standalone: true,
@@ -142,10 +147,10 @@ export class MyComponent { }
 
 ## Compatibility
 
-- **Angular**: 17.0.0+
-- **TypeScript**: 5.0+
+- **Angular**: 22.0.0+
+- **TypeScript**: 6.0+
 - **Browsers**: Modern browsers with CSS Grid support
-- **Node.js**: 18.0.0+
+- **Node.js**: 22.22.3+
 
 ## Documentation
 

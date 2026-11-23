@@ -9,13 +9,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Angular 22 support** - the library and demo app now build and test against Angular 22.3,
+  TypeScript 6.0 and Node.js 22.22.3+. Peer dependencies are `@angular/core >=22.0.0` and
+  `@angular/common >=22.0.0`.
+- **Scoped package name** - the published package is now
+  `@codewithrajat/rm-ng-dynamic-layout`; install and import examples in the README and docs use the
+  new name.
 - **Biome tooling** - `biome.json` replaces Prettier as the single formatter, linter and import
   organiser. New scripts: `lint`, `lint:fix`, `format`, `format:check`, `check`, `check:fix`, `ci`.
 - **Unit test suite** - 71 Vitest specs covering `LayoutComponent`, `LayoutItemComponent`,
   `RmNgDynamicLayoutModule` and the public API, gated at 90% statements/branches/functions/lines
   per file.
 - **Continuous integration** - `.github/workflows/ci.yml` runs Biome checks, the unit tests with
-  coverage on Node 20/22/24 and both production builds. It is a pass/fail quality gate only — it
+  coverage on Node 22/24 and both production builds. It is a pass/fail quality gate only — it
   uploads no artifacts and publishes nothing.
 - **CI trigger restriction** - the workflow only starts for the `main` branch, for tags whose commit
   is contained in `main`, and for manual runs started on `main`. A dedicated `guard` job validates
@@ -95,4 +101,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Dependencies** - Only peer dependencies on Angular core/common
 - **Build system** - ng-packagr with ESM/CommonJS dual format
 
-[1.0.0]: https://github.com/yourusername/rm-ng-dynamic-layout/releases/tag/v1.0.0
+[1.0.0]: https://github.com/malikrajat/rm-ng-dynamic-layout/releases/tag/v1.0.0

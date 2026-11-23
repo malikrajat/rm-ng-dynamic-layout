@@ -12,7 +12,7 @@
     "isolatedModules": true,
     "experimentalDecorators": true,
     "paths": {
-      "rm-ng-dynamic-layout": ["./dist/rm-ng-dynamic-layout"]
+      "@codewithrajat/rm-ng-dynamic-layout": ["./dist/rm-ng-dynamic-layout"]
     },
     "importHelpers": true,
     "target": "ES2022",

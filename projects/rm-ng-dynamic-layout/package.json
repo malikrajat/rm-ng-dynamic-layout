@@ -1,7 +1,10 @@
 {
-  "name": "rm-ng-dynamic-layout",
+  "name": "@codewithrajat/rm-ng-dynamic-layout",
   "version": "1.0.0",
   "description": "A content-agnostic Angular layout library using CSS Grid for flexible, responsive layouts with zero JavaScript overhead",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "keywords": [
     "angular",
     "angular-library",
@@ -22,17 +25,9 @@
     "standalone",
     "angular-components",
     "angular-component",
-    "angular17",
-    "angular18",
-    "angular19",
-    "angular20",
-    "angular21",
-    "angular-17",
-    "angular-18",
-    "angular-19",
-    "angular-20",
-    "angular-21",
-    "angular-17-plus",
+    "angular22",
+    "angular-22",
+    "angular-22-plus",
     "angular-layout",
     "angular-layout-library",
     "angular-layout-component",
@@ -66,7 +61,7 @@
     "css-grid-angular",
     "grid-layout-angular",
     "responsive-grid-angular",
-    "rm-ng-dynamic-layout",
+    "@codewithrajat/rm-ng-dynamic-layout",
     "rm-layout",
     "rm-layout-item",
     "dynamic-layout",
@@ -503,37 +498,37 @@
   "author": {
     "name": "RM Dynamic Layout Contributors",
     "email": "support@rajatmalik.dev",
-    "url": "https://github.com/yourusername/rm-ng-dynamic-layout"
+    "url": "https://github.com/malikrajat/rm-ng-dynamic-layout"
   },
   "maintainers": [
     {
       "name": "RM Dynamic Layout Team",
       "email": "support@rajatmalik.dev",
-      "url": "https://github.com/yourusername/rm-ng-dynamic-layout"
+      "url": "https://github.com/malikrajat/rm-ng-dynamic-layout"
     }
   ],
   "contributors": [
     {
       "name": "Community Contributors",
       "email": "support@rajatmalik.dev",
-      "url": "https://github.com/yourusername/rm-ng-dynamic-layout/graphs/contributors"
+      "url": "https://github.com/malikrajat/rm-ng-dynamic-layout/graphs/contributors"
     }
   ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/rm-ng-dynamic-layout.git",
+    "url": "https://github.com/malikrajat/rm-ng-dynamic-layout.git",
     "directory": "projects/rm-ng-dynamic-layout"
   },
   "homepage": "https://rm-dynamic-layout.dev",
   "bugs": {
-    "url": "https://github.com/yourusername/rm-ng-dynamic-layout/issues",
+    "url": "https://github.com/malikrajat/rm-ng-dynamic-layout/issues",
     "email": "support@rajatmalik.dev"
   },
   "funding": [
     {
       "type": "github",
-      "url": "https://github.com/sponsors/yourusername"
+      "url": "https://github.com/sponsors/malikrajat"
     },
     {
       "type": "opencollective",
@@ -541,7 +536,7 @@
     }
   ],
   "engines": {
-    "node": ">=18.19.0",
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0",
     "npm": ">=9.0.0",
     "yarn": ">=1.22.0",
     "pnpm": ">=8.0.0"
@@ -556,8 +551,8 @@
     "arm64"
   ],
   "peerDependencies": {
-    "@angular/common": ">=17.0.0",
-    "@angular/core": ">=17.0.0"
+    "@angular/common": ">=22.0.0",
+    "@angular/core": ">=22.0.0"
   },
   "peerDependenciesMeta": {
     "@angular/common": {
@@ -591,13 +586,6 @@
   },
   "ng-add": {
     "save": "dependencies"
-  },
-  "ng-update": {
-    "migrations": "./migrations/migration-collection.json",
-    "packageGroup": [
-      "@angular/core",
-      "@angular/common"
-    ]
   },
   "publishConfig": {
     "access": "public",

@@ -1,4 +1,4 @@
-# Contributing to RM Angular Dynamic Layout
+# Contributing to @codewithrajat/rm-ng-dynamic-layout
 
 Thank you for your interest in contributing! This document provides guidelines for contributing to this project.
 
@@ -42,7 +42,7 @@ For feature requests:
 
 ```bash
 # Clone your fork
-git clone https://github.com/yourusername/rm-ng-dynamic-layout.git
+git clone https://github.com/malikrajat/rm-ng-dynamic-layout.git
 cd rm-ng-dynamic-layout
 
 # Install dependencies (npm 10+)

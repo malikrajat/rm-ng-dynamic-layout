@@ -1,8 +1,8 @@
-# RM Angular Dynamic Layout
+# @codewithrajat/rm-ng-dynamic-layout
 
 <p align="center">
   <img src="https://img.shields.io/badge/npm-1.0.0-blue?logo=npm&logoColor=white" alt="npm package 1.0.0">
-  <img src="https://img.shields.io/badge/Angular-17%2B-DD0031?logo=angular&logoColor=white" alt="Angular 17+">
+  <img src="https://img.shields.io/badge/Angular-22%2B-DD0031?logo=angular&logoColor=white" alt="Angular 22+">
   <img src="https://img.shields.io/badge/TypeScript-declarations-blue?logo=typescript&logoColor=white" alt="TypeScript declarations included">
   <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="license">
   <img src="https://img.shields.io/github/issues/malikrajat/rm-ng-dynamic-layout" alt="Open issues">
@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/CSS%20Variables-35%2B-success" alt="More than 35 CSS custom properties">
   <img src="https://img.shields.io/badge/Container%20Queries-ready-success" alt="Container queries ready">
   <img src="https://img.shields.io/badge/Standalone%20%2B%20NgModule-supported-success" alt="Standalone components and NgModule support">
-  <img src="https://img.shields.io/badge/Frameworks-Any%20Angular%2017%2B-blue" alt="Works with any Angular 17+ app">
+  <img src="https://img.shields.io/badge/Frameworks-Any%20Angular%2022%2B-blue" alt="Works with any Angular 22+ app">
   <img src="https://img.shields.io/badge/browsers-Chrome%20%7C%20Firefox%20%7C%20Safari%20%7C%20Edge-blue" alt="Supported browsers">
   <img src="https://img.shields.io/badge/commits-conventional-success" alt="Conventional commits">
   <img src="https://img.shields.io/badge/Tests-71%20specs-success" alt="71 unit specs">
@@ -37,7 +37,9 @@
 
 <div align="center">
   <h3>
-    <a href="https://www.npmjs.com/package/rm-ng-dynamic-layout">View on npm</a>
+    <a href="https://stackblitz.com/edit/stackblitz-starters-2dbzubwa">Live Demo</a>
+    •
+    <a href="https://www.npmjs.com/package/@codewithrajat/rm-ng-dynamic-layout">View on npm</a>
     •
     <a href="https://github.com/malikrajat/rm-ng-dynamic-layout">Source Code</a>
     •
@@ -68,6 +70,7 @@
 
 ## Table of Contents
 
+- [Live Demo & Playground](#live-demo--playground)
 - [Installation](./docs/INSTALLATION.md)
 - [Quick Start / Usage](#quick-start)
 - [API Reference](./docs/API_REFERENCE.md)
@@ -91,29 +94,64 @@
 
 ## Live Demo & Playground
 
-| | |
-| --- | --- |
-| <a href="#quick-start" target="_blank"><img src="https://img.shields.io/badge/Run_the_Demo-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Run the Demo"/></a><br/><br/><sub><b>Local Playground</b></sub><br/><sub><code>npm start</code> — no hosted account required</sub> | <a href="./docs/USAGE.md" target="_blank"><img src="https://img.shields.io/badge/Documentation-1976D2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentation"/></a><br/><br/><sub><b>Usage Guide</b></sub><br/><sub>Concepts, spans, areas and styling</sub> |
-| <a href="./examples/README.md" target="_blank"><img src="https://img.shields.io/badge/Code_Examples-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code Examples"/></a><br/><br/><sub><b>Complete Examples</b></sub><br/><sub>Eight copy-paste ready categories</sub> | <a href="https://www.npmjs.com/package/rm-ng-dynamic-layout" target="_blank"><img src="https://img.shields.io/badge/npm_Package-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm Package"/></a><br/><br/><sub><b>npm Registry</b></sub><br/><sub>Install and view package details</sub> |
-| <a href="https://github.com/malikrajat/rm-ng-dynamic-layout" target="_blank"><img src="https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/></a><br/><br/><sub><b>Source Code</b></sub><br/><sub>Star, fork, and contribute</sub> | <a href="./docs/API_REFERENCE.md" target="_blank"><img src="https://img.shields.io/badge/API_Reference-375A7F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="API Reference"/></a><br/><br/><sub><b>API Reference</b></sub><br/><sub>Components, inputs, classes and variables</sub> |
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://stackblitz.com/edit/stackblitz-starters-2dbzubwa" target="_blank"><img src="https://img.shields.io/badge/Open_in_StackBlitz-1389FD?style=for-the-badge&logo=stackblitz&logoColor=white" alt="Open in StackBlitz"/></a><br/><br/>
+      <sub><b>Live Demo</b></sub><br/>
+      <sub>Run the library in StackBlitz — no setup required</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/USAGE.md" target="_blank"><img src="https://img.shields.io/badge/Documentation-1976D2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentation"/></a><br/><br/>
+      <sub><b>Usage Guide</b></sub><br/>
+      <sub>Concepts, spans, areas and styling</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./examples/README.md" target="_blank"><img src="https://img.shields.io/badge/Code_Examples-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code Examples"/></a><br/><br/>
+      <sub><b>Complete Examples</b></sub><br/>
+      <sub>Eight copy-paste ready categories</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.npmjs.com/package/@codewithrajat/rm-ng-dynamic-layout" target="_blank"><img src="https://img.shields.io/badge/npm_Package-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm Package"/></a><br/><br/>
+      <sub><b>npm Registry</b></sub><br/>
+      <sub>Install and view package details</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/malikrajat/rm-ng-dynamic-layout" target="_blank"><img src="https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/></a><br/><br/>
+      <sub><b>Source Code</b></sub><br/>
+      <sub>Star, fork, and contribute</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./docs/API_REFERENCE.md" target="_blank"><img src="https://img.shields.io/badge/API_Reference-375A7F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="API Reference"/></a><br/><br/>
+      <sub><b>API Reference</b></sub><br/>
+      <sub>Components, inputs, classes and variables</sub>
+    </td>
+  </tr>
+</table>
+
+Prefer running locally? Clone the repository and run `npm start` — the demo application is included in the workspace.
 
 ## Quick Start
 
-`rm-ng-dynamic-layout` is a small, content-agnostic layout library for Angular. It gives you two standalone CSS Grid components — `rm-layout` for the container and `rm-layout-item` for placement — plus mobile-first utility classes and more than 35 CSS custom properties for styling and theming. There is no layout JavaScript: your configuration is written to CSS custom properties, and the browser performs every measurement, reflow and breakpoint change.
+`@codewithrajat/rm-ng-dynamic-layout` is a small, content-agnostic layout library for Angular. It gives you two standalone CSS Grid components — `rm-layout` for the container and `rm-layout-item` for placement — plus mobile-first utility classes and more than 35 CSS custom properties for styling and theming. There is no layout JavaScript: your configuration is written to CSS custom properties, and the browser performs every measurement, reflow and breakpoint change.
 
-It supports standalone components and the classic `RmNgDynamicLayoutModule`, works with any content (cards, charts, tables, forms, entire feature modules), and ships with full TypeScript declarations. Angular 17+ is supported, and the workspace itself is built and tested against Angular 21.
+It supports standalone components and the classic `RmNgDynamicLayoutModule`, works with any content (cards, charts, tables, forms, entire feature modules), and ships with full TypeScript declarations. Angular 22+ is supported, and the workspace itself is built and tested against Angular 22.3.
 
 ### Installation
 
 ```bash
-npm install rm-ng-dynamic-layout
+npm install @codewithrajat/rm-ng-dynamic-layout
 ```
 
 ### Basic Usage
 
 ```ts
 import { Component } from '@angular/core';
-import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
+import { LayoutComponent, LayoutItemComponent } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @Component({
   selector: 'app-dashboard',
@@ -154,7 +192,7 @@ The container becomes a CSS Grid with twelve columns, and each item spans the nu
 - **Standalone and NgModule**: Works in modern standalone applications and in existing module-based projects
 - **Fully typed**: `LayoutConfig`, `LayoutItemConfig` and `ResponsiveConfig<T>` ship with the published declarations
 - **Tree-shakable**: `sideEffects: false`, static ESM exports and an Angular Package Format build with `fesm2022/` plus `types/`
-- **Angular 17+**: Peer dependencies on `@angular/core` and `@angular/common` only, with `tslib` as the single runtime dependency
+- **Angular 22+**: Peer dependencies on `@angular/core` and `@angular/common` only, with `tslib` as the single runtime dependency
 - **Tested and gated**: 71 Vitest specs with a 90% statements, branches, functions and lines coverage gate
 - **Documented**: API reference, responsive patterns, CSS variables, styling guide, eight example categories and per-topic docs
 
@@ -168,16 +206,16 @@ Choose your preferred package manager:
 
 ```bash
 # npm
-npm install rm-ng-dynamic-layout
+npm install @codewithrajat/rm-ng-dynamic-layout
 
 # pnpm
-pnpm add rm-ng-dynamic-layout
+pnpm add @codewithrajat/rm-ng-dynamic-layout
 
 # yarn
-yarn add rm-ng-dynamic-layout
+yarn add @codewithrajat/rm-ng-dynamic-layout
 
 # bun
-bun add rm-ng-dynamic-layout
+bun add @codewithrajat/rm-ng-dynamic-layout
 ```
 
 ### 2. Basic Integration
@@ -186,7 +224,7 @@ bun add rm-ng-dynamic-layout
 
 ```ts
 import { Component } from '@angular/core';
-import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
+import { LayoutComponent, LayoutItemComponent } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @Component({
   selector: 'app-quick-start',
@@ -210,7 +248,7 @@ export class QuickStartComponent {}
 ```ts
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
-import { RmNgDynamicLayoutModule } from 'rm-ng-dynamic-layout';
+import { RmNgDynamicLayoutModule } from '@codewithrajat/rm-ng-dynamic-layout';
 import { AppComponent } from './app.component';
 
 @NgModule({
@@ -297,8 +335,8 @@ Named areas document the intent of the layout in the same place it is defined, a
 
 ```ts
 import { Component } from '@angular/core';
-import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
-import type { LayoutConfig, LayoutItemConfig } from 'rm-ng-dynamic-layout';
+import { LayoutComponent, LayoutItemComponent } from '@codewithrajat/rm-ng-dynamic-layout';
+import type { LayoutConfig, LayoutItemConfig } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @Component({
   selector: 'app-advanced',
@@ -435,7 +473,7 @@ Explore the recipes in [`examples/`](./examples/README.md). Every page is copy-p
 For detailed installation instructions, see the [Installation guide](./docs/INSTALLATION.md).
 
 ```bash
-npm install rm-ng-dynamic-layout
+npm install @codewithrajat/rm-ng-dynamic-layout
 ```
 
 Then import `LayoutComponent` and `LayoutItemComponent` in the standalone component that needs them, or import `RmNgDynamicLayoutModule` once in a module-based application. No global stylesheet import is required: the grid, utility classes and item styles are bundled with the components.
@@ -444,10 +482,10 @@ Then import `LayoutComponent` and `LayoutItemComponent` in the standalone compon
 
 | Dependency         | Supported version |
 | ------------------ | ----------------- |
-| `@angular/core`    | `>=17.0.0`        |
-| `@angular/common`  | `>=17.0.0`        |
-| TypeScript         | `5.0+`            |
-| Node.js            | `18.19+`          |
+| `@angular/core`    | `>=22.0.0`        |
+| `@angular/common`  | `>=22.0.0`        |
+| TypeScript         | `6.0+`            |
+| Node.js            | `22.22.3+`        |
 | npm                | `9+`              |
 
 `tslib` is the only runtime dependency. The package has `sideEffects: false` and publishes `fesm2022/` plus `types/`, so modern bundlers can tree-shake anything you do not import.
@@ -477,7 +515,7 @@ Nested layouts are supported: an `rm-layout` can live inside an `rm-layout-item`
 
 ## Browser Support
 
-`rm-ng-dynamic-layout` requires a browser with CSS Grid support.
+`@codewithrajat/rm-ng-dynamic-layout` requires a browser with CSS Grid support.
 
 | Browser          | Supported |
 | ---------------- | --------- |
@@ -495,7 +533,7 @@ Container queries, where used, require a browser that supports `@container`. The
 ## Versioning & Angular Compatibility
 
 - Releases follow [Semantic Versioning](https://semver.org/).
-- Peer dependencies declare Angular `>=17.0.0`; the workspace builds and tests against Angular 21.
+- Peer dependencies declare Angular `>=22.0.0`; the workspace builds and tests against Angular 22.
 - Breaking changes are grouped into major releases with migration notes in the [changelog](./projects/rm-ng-dynamic-layout/CHANGELOG.md).
 - Deprecations are announced before removal and documented in the [breaking change policy](./docs/BREAKING_CHANGE_POLICY.md).
 
@@ -545,10 +583,9 @@ This project is licensed under the MIT License — see the [LICENSE](./projects/
 <details>
 <summary><strong>Which Angular versions are supported?</strong></summary>
 
-Angular **17 and newer**. The peer dependencies are `@angular/core >=17.0.0` and
-`@angular/common >=17.0.0`. The workspace itself is built and tested with Angular 21, which keeps
-the package ready for current applications while remaining usable in older standalone and
-module-based projects.
+Angular **22 and newer**. The peer dependencies are `@angular/core >=22.0.0` and
+`@angular/common >=22.0.0`. The workspace itself is built and tested with Angular 22, so the
+package stays aligned with the current Angular toolchain.
 
 </details>
 
@@ -718,7 +755,7 @@ already batches and optimizes media-query updates.
 #### 4. Reuse and Reassign Config Objects
 
 ```ts
-import type { LayoutConfig } from 'rm-ng-dynamic-layout';
+import type { LayoutConfig } from '@codewithrajat/rm-ng-dynamic-layout';
 
 readonly baseLayout: LayoutConfig = { columns: 12, gap: '1rem' };
 readonly compactLayout: LayoutConfig = { ...this.baseLayout, gap: '0.5rem' };
@@ -760,7 +797,7 @@ import { describe, expect, it } from 'vitest';
 import {
   LayoutComponent,
   LayoutItemComponent
-} from 'rm-ng-dynamic-layout';
+} from '@codewithrajat/rm-ng-dynamic-layout';
 
 describe('rm-layout', () => {
   it('writes the grid configuration as CSS custom properties', () => {
@@ -818,9 +855,9 @@ gap rhythm and reading order.
 
 ## Development & Tooling
 
-This workspace is an Angular 21 monorepo-style project with two targets:
+This workspace is an Angular 22 monorepo-style project with two targets:
 
-- `rm-ng-dynamic-layout` — the publishable library
+- `@codewithrajat/rm-ng-dynamic-layout` (in `projects/rm-ng-dynamic-layout`) — the publishable library
 - `rm-ng-dynamic-layout-main` — the demo application
 
 ### Commands
@@ -852,7 +889,7 @@ npm run verify          # check + build + test:coverage
 - **Coverage gate:** the library requires **90% statements, branches, functions and lines per
   file**; the test run fails below that. Reports are written to `coverage/`.
 - **CI:** `.github/workflows/ci.yml` runs `npm ci`, the Biome format/lint checks, the library and
-  demo app unit tests with coverage (Node 20, 22 and 24) and both production builds. It is a
+  demo app unit tests with coverage (Node 22 and 24) and both production builds. It is a
   pass/fail gate only — it uploads no artifacts and publishes nothing.
 - **CI triggers:** the workflow runs for the `main` branch, for tags whose commit is contained in
   `main`, and for manual runs started on `main`. No other branch can start it. To allow another
@@ -890,7 +927,7 @@ See `projects/rm-ng-dynamic-layout/CONTRIBUTING.md` for the full contributor gui
 
 ### From a Bootstrap or Tailwind Grid
 
-| Bootstrap / Tailwind concept       | RM Angular Dynamic Layout                                    |
+| Bootstrap / Tailwind concept       | `@codewithrajat/rm-ng-dynamic-layout`                        |
 | ---------------------------------- | ------------------------------------------------------------ |
 | `row` / `col-*` wrappers            | `rm-layout` + `rm-layout-item`                               |
 | `col-md-6`                          | `cssClass="rm-item-md-span-6"`                               |
@@ -901,7 +938,7 @@ See `projects/rm-ng-dynamic-layout/CONTRIBUTING.md` for the full contributor gui
 
 ### From `@angular/flex-layout`
 
-| Flex Layout directive               | RM Angular Dynamic Layout                                    |
+| Flex Layout directive               | `@codewithrajat/rm-ng-dynamic-layout`                        |
 | ----------------------------------- | ------------------------------------------------------------ |
 | `fxLayout="row wrap"`               | CSS Grid with `columns` and `autoFlow`                        |
 | `fxLayoutGap="16px"`                | `gap="1rem"`                                                  |
@@ -911,7 +948,7 @@ See `projects/rm-ng-dynamic-layout/CONTRIBUTING.md` for the full contributor gui
 
 ### From Hand-Written CSS Grid
 
-| Hand-written CSS                     | RM Angular Dynamic Layout                                    |
+| Hand-written CSS                     | `@codewithrajat/rm-ng-dynamic-layout`                        |
 | ------------------------------------ | ------------------------------------------------------------ |
 | `display: grid` on a wrapper         | `rm-layout` (the host is the grid)                           |
 | `grid-template-columns: repeat(12, 1fr)` | `[config]="{ columns: 12 }"`                            |
@@ -987,7 +1024,7 @@ Check the peer dependency ranges and the installed Angular version:
 npm ls @angular/core @angular/common
 ```
 
-The package requires Angular 17 or newer. The workspace's own toolchain uses Angular 21, so a
+The package requires Angular 22 or newer. The workspace's own toolchain uses Angular 22, so a
 checkout of this repository may require a newer Node.js version than a consumer application.
 
 #### Issue: Layout is not filling the viewport
@@ -1186,7 +1223,7 @@ does not change the reading order for keyboard and screen-reader users.
 
 ## Statistics
 
-[![npm](https://img.shields.io/badge/npm-1.0.0-blue?logo=npm)](https://www.npmjs.com/package/rm-ng-dynamic-layout)
+[![npm](https://img.shields.io/badge/npm-1.0.0-blue?logo=npm)](https://www.npmjs.com/package/@codewithrajat/rm-ng-dynamic-layout)
 [![GitHub issues](https://img.shields.io/github/issues/malikrajat/rm-ng-dynamic-layout.svg)](https://github.com/malikrajat/rm-ng-dynamic-layout/issues)
 [![GitHub stars](https://img.shields.io/github/stars/malikrajat/rm-ng-dynamic-layout.svg?style=social)](https://github.com/malikrajat/rm-ng-dynamic-layout/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/malikrajat/rm-ng-dynamic-layout/blob/main/projects/rm-ng-dynamic-layout/LICENSE)
@@ -1195,7 +1232,7 @@ does not change the reading order for keyboard and screen-reader users.
 
 ## Support This Project
 
-If **RM Angular Dynamic Layout** has helped you build cleaner, faster Angular layouts, please consider
+If **@codewithrajat/rm-ng-dynamic-layout** has helped you build cleaner, faster Angular layouts, please consider
 giving it a star. If it has saved you development time and helped keep layout CSS out of your
 feature components, **a star means a lot!**
 
@@ -1242,7 +1279,7 @@ Need assistance? We're here to help!
 ### Documentation
 
 - [GitHub Repository](https://github.com/malikrajat/rm-ng-dynamic-layout)
-- [npm Package](https://www.npmjs.com/package/rm-ng-dynamic-layout)
+- [npm Package](https://www.npmjs.com/package/@codewithrajat/rm-ng-dynamic-layout)
 - [Usage Guide](./docs/USAGE.md)
 - [Changelog](https://github.com/malikrajat/rm-ng-dynamic-layout/blob/main/projects/rm-ng-dynamic-layout/CHANGELOG.md)
 
@@ -1476,8 +1513,9 @@ Author of 10+ open-source libraries and 100+ technical articles, driving innovat
 </p>
 
 <p align="center">
+  <a href="https://stackblitz.com/edit/stackblitz-starters-2dbzubwa">Live StackBlitz Demo</a> •
   <a href="https://github.com/malikrajat/rm-ng-dynamic-layout/stargazers">Star on GitHub</a> •
-  <a href="https://www.npmjs.com/package/rm-ng-dynamic-layout">View on npm</a> •
+  <a href="https://www.npmjs.com/package/@codewithrajat/rm-ng-dynamic-layout">View on npm</a> •
   <a href="https://github.com/malikrajat/rm-ng-dynamic-layout/issues">Report Issue</a> •
   <a href="./examples/README.md">Browse Examples</a>
 </p>

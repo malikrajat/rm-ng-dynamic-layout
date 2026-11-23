@@ -1,4 +1,4 @@
-# RM Angular Dynamic Layout
+# @codewithrajat/rm-ng-dynamic-layout
 
 Content-agnostic CSS Grid utilities and components for modern Angular. Zero JS overhead for layout, rich responsive utilities, and theming via CSS variables.
 
@@ -37,6 +37,7 @@ Content-agnostic CSS Grid utilities and components for modern Angular. Zero JS o
 - Works with nested layouts and complex dashboards
 
 ## Live Demo
+- [Open the StackBlitz demo](https://stackblitz.com/edit/stackblitz-starters-2dbzubwa)
 - Examples app routes: `/examples` in the demo application
 - Browse code samples in `examples/` and docs in `docs/`
 
@@ -48,7 +49,7 @@ Content-agnostic CSS Grid utilities and components for modern Angular. Zero JS o
 
 ## Installation
 ```bash
-npm install rm-ng-dynamic-layout
+npm install @codewithrajat/rm-ng-dynamic-layout
 ```
 Import standalone components where needed.
 - See `docs/INSTALLATION.md`
@@ -56,7 +57,7 @@ Import standalone components where needed.
 ## Quick Start
 ```ts
 import { Component } from '@angular/core';
-import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
+import { LayoutComponent, LayoutItemComponent } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @Component({
   selector: 'app-quick-start',
@@ -87,7 +88,7 @@ export class QuickStartComponent {}
 - See `docs/ADVANCED_CONFIGURATION.md`
 
 ## Peer Dependencies
-- Angular 17+, TypeScript 5+, Node 18+, npm 9+
+- Angular 22+, TypeScript 6+, Node 22.22.3+, npm 9+
 - See `docs/PEER_DEPENDENCY.md`
 
 ## Best Practices
@@ -127,9 +128,9 @@ export class QuickStartComponent {}
 
 ## Development & Tooling
 
-This workspace is an Angular 21 monorepo-style project with two targets:
+This workspace is an Angular 22 monorepo-style project with two targets:
 
-- `rm-ng-dynamic-layout` — the publishable library
+- `@codewithrajat/rm-ng-dynamic-layout` (in `projects/rm-ng-dynamic-layout`) - the publishable library
 - `rm-ng-dynamic-layout-main` — the demo application
 
 ### Commands
@@ -161,7 +162,7 @@ npm run verify          # check + build + test:coverage
 - **Coverage gate:** the library requires **90% statements, branches, functions and lines per
   file**; the build fails below that. Reports are written to `coverage/`.
 - **CI:** `.github/workflows/ci.yml` runs `npm ci`, the Biome format/lint checks, the library and
-  demo app unit tests with coverage (Node 20, 22 and 24) and both production builds. It is a
+  demo app unit tests with coverage (Node 22 and 24) and both production builds. It is a
   pass/fail gate only — it uploads no artifacts and publishes nothing.
 - **CI triggers:** the workflow runs for the `main` branch, for tags whose commit is contained in
   `main`, and for manual runs started on `main`. No other branch can start it. To allow another

@@ -1,5 +1,5 @@
 /*
- * Public API Surface of rm-ng-dynamic-layout
+ * Public API Surface of @codewithrajat/rm-ng-dynamic-layout
  */
 
 export * from './lib/layout/layout.component';

@@ -1,6 +1,6 @@
 # Styling Examples
 
-This document provides practical examples of how to style and customize the RM Angular Dynamic Layout library.
+This document provides practical examples of how to style and customize the @codewithrajat/rm-ng-dynamic-layout library.
 
 ## Example 1: Card Grid Layout
 

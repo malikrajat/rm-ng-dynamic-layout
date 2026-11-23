@@ -5,8 +5,8 @@ This document explains the comprehensive package.json enhancements made for opti
 ## 🎯 Enhanced Keywords (400+ Strategic Terms)
 
 ### Core Technology Keywords
-- **Angular Versions**: `angular`, `angular17` through `angular21`, plus hyphenated variants - Version-specific discoverability
-- **Package Identity**: `rm-ng-dynamic-layout`, `rm-layout`, `rm-layout-item` - Exact package and selector matches
+- **Angular Versions**: `angular`, `angular22`, `angular-22`, plus hyphenated variants - Version-specific discoverability
+- **Package Identity**: `@codewithrajat/rm-ng-dynamic-layout`, `rm-layout`, `rm-layout-item` - Exact package and selector matches
 - **Layout Technologies**: `css-grid`, `cssgrid`, `grid-layout`, `flexbox-alternative` - Core functionality
 - **Responsive Design**: `responsive`, `responsive-design`, `mobile-first`, `breakpoints` - Key features
 - **Component Architecture**: `standalone-components`, `tree-shakable`, `content-agnostic` - Modern Angular
@@ -46,19 +46,19 @@ This document explains the comprehensive package.json enhancements made for opti
   "author": {
     "name": "RM Dynamic Layout Contributors",
     "email": "contact@rm-dynamic-layout.dev",
-    "url": "https://github.com/yourusername/rm-ng-dynamic-layout"
+    "url": "https://github.com/malikrajat/rm-ng-dynamic-layout"
   },
   "maintainers": [
     {
       "name": "RM Dynamic Layout Team",
       "email": "maintainers@rm-dynamic-layout.dev",
-      "url": "https://github.com/yourusername/rm-ng-dynamic-layout"
+      "url": "https://github.com/malikrajat/rm-ng-dynamic-layout"
     }
   ],
   "contributors": [
     {
       "name": "Community Contributors",
-      "url": "https://github.com/yourusername/rm-ng-dynamic-layout/graphs/contributors"
+      "url": "https://github.com/malikrajat/rm-ng-dynamic-layout/graphs/contributors"
     }
   ]
 }
@@ -69,12 +69,12 @@ This document explains the comprehensive package.json enhancements made for opti
 {
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/rm-ng-dynamic-layout.git",
+    "url": "https://github.com/malikrajat/rm-ng-dynamic-layout.git",
     "directory": "projects/rm-ng-dynamic-layout"
   },
   "homepage": "https://rm-dynamic-layout.dev",
   "bugs": {
-    "url": "https://github.com/yourusername/rm-ng-dynamic-layout/issues",
+    "url": "https://github.com/malikrajat/rm-ng-dynamic-layout/issues",
     "email": "bugs@rm-dynamic-layout.dev"
   }
 }
@@ -86,7 +86,7 @@ This document explains the comprehensive package.json enhancements made for opti
   "funding": [
     {
       "type": "github",
-      "url": "https://github.com/sponsors/yourusername"
+      "url": "https://github.com/sponsors/malikrajat"
     },
     {
       "type": "opencollective",
@@ -102,7 +102,7 @@ This document explains the comprehensive package.json enhancements made for opti
 ```json
 {
   "engines": {
-    "node": ">=18.19.0",
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0",
     "npm": ">=9.0.0",
     "yarn": ">=1.22.0",
     "pnpm": ">=8.0.0"
@@ -122,8 +122,8 @@ This document explains the comprehensive package.json enhancements made for opti
 ```json
 {
   "peerDependencies": {
-    "@angular/common": ">=17.0.0",
-    "@angular/core": ">=17.0.0"
+    "@angular/common": ">=22.0.0",
+    "@angular/core": ">=22.0.0"
   },
   "peerDependenciesMeta": {
     "@angular/common": { "optional": false },

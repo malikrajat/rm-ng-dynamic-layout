@@ -7,7 +7,7 @@ Techniques covering responsive configs, grid areas, alignment, ordering, and dat
 ```typescript
 // app.component.ts
 import { Component } from '@angular/core';
-import { ResponsiveConfig } from 'rm-ng-dynamic-layout';
+import { ResponsiveConfig } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @Component({ selector: 'app-advanced', templateUrl: './advanced.component.html' })
 export class AdvancedComponent {

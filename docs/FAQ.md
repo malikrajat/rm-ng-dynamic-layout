@@ -1,6 +1,6 @@
 # FAQ
 
-Common questions and quick answers about RM Dynamic Layout.
+Common questions and quick answers about @codewithrajat/rm-ng-dynamic-layout.
 
 - What versions of Angular are supported?
 - Do I need JavaScript for responsiveness?

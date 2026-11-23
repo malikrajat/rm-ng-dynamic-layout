@@ -1,6 +1,6 @@
 # Responsive Patterns Guide
 
-This guide demonstrates how to create responsive layouts using pure CSS with the RM Angular Dynamic Layout library. No JavaScript is required - everything is handled through CSS classes and media queries.
+This guide demonstrates how to create responsive layouts using pure CSS with the @codewithrajat/rm-ng-dynamic-layout library. No JavaScript is required - everything is handled through CSS classes and media queries.
 
 ## Breakpoint System
 

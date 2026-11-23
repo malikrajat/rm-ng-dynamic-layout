@@ -1,6 +1,8 @@
 # Dynamic Layout Examples
 
-A curated gallery of example layouts built with `rm-ng-dynamic-layout`. Browse practical, well-documented patterns from simple grids to complex, responsive, configurable, and themed implementations.
+A curated gallery of example layouts built with `@codewithrajat/rm-ng-dynamic-layout`. Browse practical, well-documented patterns from simple grids to complex, responsive, configurable, and themed implementations.
+
+**Try it live:** [Open the StackBlitz demo](https://stackblitz.com/edit/stackblitz-starters-2dbzubwa).
 
 ## Categories
 
@@ -22,7 +24,7 @@ Install and use the components either via the provided Angular module or standal
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { AppComponent } from './app.component';
-import { RmNgDynamicLayoutModule } from 'rm-ng-dynamic-layout';
+import { RmNgDynamicLayoutModule } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @NgModule({
   declarations: [AppComponent],
@@ -35,8 +37,8 @@ export class AppModule {}
 ```typescript
 // app.component.ts (Standalone component usage)
 import { Component } from '@angular/core';
-import { LayoutComponent } from 'rm-ng-dynamic-layout';
-import { LayoutItemComponent } from 'rm-ng-dynamic-layout';
+import { LayoutComponent } from '@codewithrajat/rm-ng-dynamic-layout';
+import { LayoutItemComponent } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @Component({
   selector: 'app-root',

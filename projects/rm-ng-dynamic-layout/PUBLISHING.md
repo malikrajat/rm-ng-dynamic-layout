@@ -1,6 +1,6 @@
 # Publishing Guide
 
-This guide outlines the process for publishing the RM Angular Dynamic Layout library to npm.
+This guide outlines the process for publishing the @codewithrajat/rm-ng-dynamic-layout library to npm.
 
 ## Pre-Publishing Checklist
 
@@ -138,8 +138,7 @@ The library maintains compatibility with:
 
 | Library Version | Angular Version | TypeScript | Node.js |
 |----------------|----------------|------------|---------|
-| 1.x.x          | 17.0.0+        | 5.0+       | 18.0.0+ |
-| 2.x.x          | 18.0.0+        | 5.2+       | 18.0.0+ |
+| 1.x.x          | 22.0.0+        | 6.0+       | 22.22.3+ |
 
 ### Release Channels
 
@@ -153,7 +152,7 @@ The library maintains compatibility with:
 
 ```json
 {
-  "name": "rm-ng-dynamic-layout",
+  "name": "@codewithrajat/rm-ng-dynamic-layout",
   "version": "1.0.0",
   "description": "Clear, concise description",
   "keywords": ["relevant", "searchable", "keywords"],
@@ -168,12 +167,12 @@ The library maintains compatibility with:
     "url": "https://github.com/username/repo/issues"
   },
   "engines": {
-    "node": ">=18.0.0",
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0",
     "npm": ">=8.0.0"
   },
   "peerDependencies": {
-    "@angular/common": ">=17.0.0",
-    "@angular/core": ">=17.0.0"
+    "@angular/common": ">=22.0.0",
+    "@angular/core": ">=22.0.0"
   },
   "sideEffects": false
 }
@@ -213,10 +212,10 @@ Exclude development files:
 # Install in test project
 npm pack
 cd ../test-project
-npm install ../rm-ng-dynamic-layout/rm-ng-dynamic-layout-1.0.0.tgz
+npm install ../rm-ng-dynamic-layout/codewithrajat-rm-ng-dynamic-layout-1.0.0.tgz
 
 # Test imports
-import { LayoutComponent } from 'rm-ng-dynamic-layout';
+import { LayoutComponent } from '@codewithrajat/rm-ng-dynamic-layout';
 
 # Test tree-shaking
 npm run build -- --stats-json
@@ -227,16 +226,16 @@ npx webpack-bundle-analyzer dist/stats.json
 
 ```bash
 # Install from npm
-npm install rm-ng-dynamic-layout
+npm install @codewithrajat/rm-ng-dynamic-layout
 
 # Verify package contents
-npm ls rm-ng-dynamic-layout
-npm info rm-ng-dynamic-layout
+npm ls @codewithrajat/rm-ng-dynamic-layout
+npm info @codewithrajat/rm-ng-dynamic-layout
 
 # Test in clean environment
 npx create-angular-app test-app
 cd test-app
-npm install rm-ng-dynamic-layout
+npm install @codewithrajat/rm-ng-dynamic-layout
 ```
 
 ## Troubleshooting
@@ -264,7 +263,7 @@ If a bad version is published:
 
 ```bash
 # Deprecate the version
-npm deprecate rm-ng-dynamic-layout@1.0.1 "This version has issues, use 1.0.2+"
+npm deprecate @codewithrajat/rm-ng-dynamic-layout@1.0.1 "This version has issues, use 1.0.2+"
 
 # Publish a patch version
 # Update version to 1.0.2

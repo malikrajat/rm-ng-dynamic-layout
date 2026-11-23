@@ -1,6 +1,6 @@
 # CSS Variables Reference
 
-This document provides a complete reference for all CSS custom properties (variables) available in the RM Angular Dynamic Layout library.
+This document provides a complete reference for all CSS custom properties (variables) available in the @codewithrajat/rm-ng-dynamic-layout library.
 
 ## Layout Component Variables
 

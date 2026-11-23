@@ -1,6 +1,6 @@
 # Styling & Customization Guide
 
-This guide demonstrates how to fully customize the RM Angular Dynamic Layout library using CSS variables and global overrides.
+This guide demonstrates how to fully customize the @codewithrajat/rm-ng-dynamic-layout library using CSS variables and global overrides.
 
 ## CSS Variables Contract
 

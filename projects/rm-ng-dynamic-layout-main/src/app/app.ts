@@ -1,7 +1,7 @@
 import { NgFor } from '@angular/common';
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
+import { LayoutComponent, LayoutItemComponent } from '@codewithrajat/rm-ng-dynamic-layout';
 
 @Component({
   selector: 'app-root',
@@ -11,7 +11,7 @@ import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
   styleUrl: './app.css',
 })
 export class App {
-  protected readonly title = signal('RM Angular Dynamic Layout');
+  protected readonly title = signal('@codewithrajat/rm-ng-dynamic-layout');
   protected currentTheme = signal<'light' | 'dark'>('light');
   protected activeSection = signal('hero');
 
@@ -56,7 +56,7 @@ export class App {
     },
     {
       icon: '⚡',
-      title: 'Angular 17+',
+      title: 'Angular 22+',
       description: 'Standalone components with full TypeScript support',
     },
   ];

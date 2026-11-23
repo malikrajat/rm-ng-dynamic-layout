@@ -1,11 +1,11 @@
-# RM Angular Dynamic Layout Library - Implementation Summary
+# @codewithrajat/rm-ng-dynamic-layout - Implementation Summary
 
 ## ✅ Completed Implementation
 
 ### Core Architecture
 - **Content-Agnostic Design**: Zero assumptions about rendered content
 - **CSS Grid Foundation**: Modern, powerful layout system
-- **Standalone Components**: Angular 17+ compatible with full standalone support
+- **Standalone Components**: Angular 22+ compatible with full standalone support
 - **Tree-Shakable**: Optimized bundle size with proper exports
 - **TypeScript**: Full type safety with comprehensive interfaces
 
@@ -57,10 +57,10 @@
 #### Module Export
 ```typescript
 // Traditional module import
-import { RmNgDynamicLayoutModule } from 'rm-ng-dynamic-layout';
+import { RmNgDynamicLayoutModule } from '@codewithrajat/rm-ng-dynamic-layout';
 
 // Standalone component imports
-import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
+import { LayoutComponent, LayoutItemComponent } from '@codewithrajat/rm-ng-dynamic-layout';
 ```
 
 #### Tree-Shaking Support
@@ -69,8 +69,8 @@ import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
 - Optimized bundle structure
 
 ### Build Configuration
-- **Angular 21 Compatible**: Latest Angular features
-- **ng-packagr**: Standard Angular library build process
+- **Angular 22 Compatible**: Latest Angular features
+- **@angular/build:library**: Angular Package Format build process
 - **ESM/CommonJS**: Dual module format support
 - **TypeScript Declarations**: Full type information
 
@@ -105,7 +105,7 @@ import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
 - Utility classes for common patterns
 - No style conflicts with host applications
 
-### ✅ Angular 21 Compatible
+### ✅ Angular 22 Compatible
 - Standalone component architecture
 - Modern Angular patterns
 - Optimal change detection
@@ -113,9 +113,9 @@ import { LayoutComponent, LayoutItemComponent } from 'rm-ng-dynamic-layout';
 ## 📦 Build & Distribution Ready
 
 ### Package Configuration
-- **Name**: `rm-ng-dynamic-layout`
+- **Name**: `@codewithrajat/rm-ng-dynamic-layout`
 - **Version**: `1.0.0`
-- **Peer Dependencies**: Angular ≥17.0.0
+- **Peer Dependencies**: Angular ≥22.0.0
 - **License**: MIT
 - **Tree-Shakable**: Yes
 

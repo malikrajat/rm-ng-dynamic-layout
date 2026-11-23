@@ -135,7 +135,7 @@
   <text x="654" y="447" class="tiny">The same markup, three viewport widths, zero resize listeners.</text>
 
   <!-- bottom badges -->
-  <text x="40" y="548" class="tiny">rm-layout · rm-layout-item · 90+ utility classes · 35+ CSS variables · Angular 17+</text>
+  <text x="40" y="548" class="tiny">rm-layout · rm-layout-item · 90+ utility classes · 35+ CSS variables · Angular 22+</text>
   <text x="1160" y="548" text-anchor="end" class="tiny">MIT · production ready</text>
 
   <!-- accent rail -->

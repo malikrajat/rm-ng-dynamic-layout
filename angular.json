@@ -14,7 +14,7 @@
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "configurations": {
             "production": {
               "tsConfig": "projects/rm-ng-dynamic-layout/tsconfig.lib.prod.json"
